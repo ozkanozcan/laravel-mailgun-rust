@@ -1,0 +1,20 @@
+# Changelog
+
+All notable changes to this project are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project follows
+[Semantic Versioning](https://semver.org/) (0.x releases may change the API between minor versions).
+
+## [0.1.0] - 2026-12-02
+
+First release.
+
+### Added
+
+- `mailgun` mail driver for Laravel Rust (`MAIL_MAILER=mailgun`), the counterpart of Laravel's `mailgun` mailer
+  built on `symfony/mailgun-mailer`.
+- `MailgunServiceProvider`, `MailgunConfig` section (`MAILGUN_DOMAIN`, `MAILGUN_SECRET`, `MAILGUN_ENDPOINT`,
+  `MAILGUN_SCHEME`, `MAILGUN_TIMEOUT`) and per-mailer overrides with `MailgunMailer`.
+- `MailgunOptions` transport option: tags, custom variables, templates, tracking, scheduling and more.
+- 4xx answers are returned as `MailgunRejection` carrying the HTTP response, so queued mail fails without retries
+  unless the status is 408, 409 or 429.
+- Framework-independent `MailgunClient` and `MailgunMessage` (`--no-default-features`).
