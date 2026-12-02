@@ -1,6 +1,6 @@
 # laravel-mailgun
 
-> Part of **OzSuite**, open-source packages for Laravel Rust by Özkan Özcan. See [all OzSuite packages](https://github.com/ozkanozcan/laravel-rust-packages).
+> Part of **OzSuite**, open-source packages for Laravel Rust by Özkan Özcan. A community package, not an official Laravel package. See [all OzSuite packages](https://github.com/ozkanozcan/laravel-rust-packages).
 
 Mailgun mail transport for [Laravel Rust](https://laravel.com/rust), with a standalone Mailgun send API client you can
 use without the framework. It is the counterpart of `symfony/mailgun-mailer`, which powers Laravel's `mailgun` mailer in
