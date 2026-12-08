@@ -6,7 +6,7 @@ Mailgun mail transport for [Laravel Rust](https://laravel.com/rust), with a stan
 use without the framework. It is the counterpart of `symfony/mailgun-mailer`, which powers Laravel's `mailgun` mailer in
 PHP: same settings, same Mailgun HTTP API.
 
-> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x and 0.2.x) is pre-1.0 and its API may change. All framework code in this
+> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x to 0.3.x) is pre-1.0 and its API may change. All framework code in this
 > crate lives in the `integration` module behind the `laravel` feature, so a framework change only touches that layer.
 > The core client and message builder do not depend on the framework.
 
